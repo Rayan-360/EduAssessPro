@@ -37,7 +37,7 @@
             padding: 12px;
             text-decoration: none;
             border-radius: 6px;
-            font-size: 16px;
+            font-size: 15px;
             font-weight: bold;
             transition: 0.3s;
         }
